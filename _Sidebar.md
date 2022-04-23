@@ -1,8 +1,8 @@
 * [Home](https://github.com/DogOSdev/DogOS/wiki)
-* Info & How-To
-    * What is DogOS?
-    * Current features.
-    * Building DogOS.
+* [Info & How-To](https://github.com/DogOSdev/DogOS/wiki/Info-&-How-To)
+    * [What is DogOS?](https://github.com/DogOSdev/DogOS/wiki/Info-&-How-To#what-is-dogos)
+    * [Current features.](https://github.com/DogOSdev/DogOS/wiki/Info-&-How-To#current-features)
+    * [Building DogOS.](https://github.com/DogOSdev/DogOS/wiki/Info-&-How-To#building-dogos)
 * Contributing
     * Code of Conduct
     * I just have a question.
